@@ -1,39 +1,29 @@
-# Bhavya Dhanuka
+![Bhavya Dhanuka · Data Engineering, Backend Systems and Applied AI](./profile-circuit.svg)
 
-**DATA ENGINEERING / BACKEND SYSTEMS / APPLIED AI**
+<p align="center">
+  <a href="#featured-projects"><strong>Projects</strong></a> &nbsp;·&nbsp;
+  <a href="#toolkit"><strong>Tech stack</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/Bhavyadhan26#js-contribution-activity-description"><strong>Contributions ↓</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/Bhavyadhan26?tab=repositories"><strong>Repos ↗</strong></a>
+</p>
 
-I build software that turns raw signals and records into useful outputs: dashboards, searchable updates, and alerts.
-
-[Featured projects](#featured-projects) · [Tech stack](#tech-stack) · [All repositories](https://github.com/Bhavyadhan26?tab=repositories)
-
----
+I build data pipelines, backend systems, and AI prototypes that turn raw records and sensor readings into dashboards, searchable updates, and alerts.
 
 ## Featured projects
 
-### 01 / FallGuard AI · Edge AI
-**TinyML · ESP32 · IMU · mmWave**  
-A camera-free fall-detection prototype. A motion classifier flags a possible fall, then a second stage checks for stationary presence. Use the browser simulator to explore the alert logic without hardware.  
-[View FallGuard AI →](https://github.com/Bhavyadhan26/FallGuard)
+<table width="100%">
+<tr><td width="50%" valign="top"><sub>01 · EDGE AI</sub><br><strong><a href="https://github.com/Bhavyadhan26/FallGuard">FallGuard AI ↗</a></strong><br>Camera-free fall detection prototype with two-stage verification and a browser simulator.<br><code>ESP32</code> <code>TinyML</code> <code>mmWave</code></td><td width="50%" valign="top"><sub>02 · DATA ENGINEERING</sub><br><strong><a href="https://github.com/Bhavyadhan26/ASG-Airlines-Data-Engineering">ASG Airlines ↗</a></strong><br>Excel-to-Power BI pipeline for validating, masking, and analyzing flight and booking data.<br><code>Python</code> <code>Pandas</code> <code>Power BI</code></td></tr>
+<tr><td width="50%" valign="top"><sub>03 · BACKEND AUTOMATION</sub><br><strong><a href="https://github.com/Bhavyadhan26/RegIntel">RegIntel ↗</a></strong><br>Collects regulatory updates and surfaces notices and deadlines in one place.<br><code>Django</code> <code>React</code></td><td width="50%" valign="top"><sub>04 · MOBILE + IOT</sub><br><strong><a href="https://github.com/Bhavyadhan26/StreamDash_App">StreamDash ↗</a></strong><br>An Android dashboard for monitoring live sensor readings via Firebase.<br><code>Kotlin</code> <code>Firebase</code> <code>NodeMCU</code></td></tr>
+</table>
 
-### 02 / ASG Airlines · Data engineering
-**Python · Pandas · Excel · Power BI**  
-An end-to-end pipeline that validates records, handles overnight flights, masks passenger fields in its outputs, and publishes reporting datasets for routes, delays, and bookings.  
-[View ASG Airlines →](https://github.com/Bhavyadhan26/ASG-Airlines-Data-Engineering)
+## Toolkit
 
-### 03 / RegIntel · Backend and automation
-**Django · React · Web ingestion**  
-A regulatory intelligence project that collects updates from regulator websites and brings notices and deadlines into one place.  
-[View RegIntel →](https://github.com/Bhavyadhan26/RegIntel)
+| Focus | Technologies |
+|:--|:--|
+| **Data & BI** | `Python` · `SQL` · `Pandas` · `MySQL` · `Power BI` |
+| **Backend** | `Django` · `FastAPI` · `REST APIs` |
+| **Apps & devices** | `React` · `Kotlin` · `Firebase` · `ESP32` |
 
-### 04 / StreamDash · Mobile and IoT
-**Kotlin · Android · Firebase · NodeMCU**  
-A mobile dashboard that turns live IoT sensor readings into data you can follow in real time.  
-[View StreamDash →](https://github.com/Bhavyadhan26/StreamDash_App)
+## GitHub activity
 
----
-
-## Tech stack
-
-- **Data and BI:** `Python` `SQL` `Pandas` `MySQL` `Power BI`
-- **Backend:** `Django` `FastAPI` `REST APIs`
-- **Apps and devices:** `React` `Kotlin` `Firebase` `ESP32`
+[**Jump to my live contribution calendar and activity ↓**](https://github.com/Bhavyadhan26#js-contribution-activity-description)
